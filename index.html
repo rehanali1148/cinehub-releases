@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>CineHub — Free Media &amp; IPTV Player for Android Phone &amp; TV</title>
+  <meta name="description" content="Download CineHub (4 MB APK) for Android Phones, Tablets, Android TV, and Fire TV. Direct Links, Ad-Blocked Web Cinema, QR TV Sync, Multi-View, EPG &amp; OpenSubtitles.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">CH</span>
+        <span>CineHub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Download</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">v1.0.0 Beta • Only 4 MB • Phone + Android TV</span>
+      <h1>Your All-in-One Cinema &amp; Live TV Player</h1>
+      <p class="hero-lead">
+        Play direct video links, open movie sites with popups blocked, push IPTV playlists to your TV via QR code,
+        and stream smoothly even on slow mobile data.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://aftv.news/3763024">
+          Download APK (Android Phone &amp; TV)
+        </a>
+        <a class="btn btn-secondary" href="https://appdistribution.firebase.dev/i/f53bf1f2e79560fc">
+          Join Firebase Beta Test
+        </a>
+      </div>
+
+      <div class="tv-box">
+        <div>
+          <strong>Android TV / Fire TV Downloader Code</strong>
+          <div class="tv-code" id="tv-code">3763024</div>
+        </div>
+        <button type="button" class="btn btn-secondary" id="copy-code-btn">Copy Code</button>
+      </div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">Everything Inside One 4 MB App</h2>
+      <div class="feature-grid">
+        <article class="card">
+          <h3>Direct Link &amp; Ad-Blocked Browser</h3>
+          <p>Paste any .mp4, .mkv, .m3u8, or .mpd stream URL, or browse websites with popups and ad domains blocked before launching CineHub's native player.</p>
+        </article>
+        <article class="card">
+          <h3>Low-Bandwidth Anti-Buffer Engine</h3>
+          <p>Sub-second playback start, automatic 720p bitrate capping on slow or metered connections, and compressed disk-cached thumbnails.</p>
+        </article>
+        <article class="card">
+          <h3>Phone QR Companion Push</h3>
+          <p>Scan a QR code on your phone over Wi-Fi to send long M3U URLs or Xtream API credentials straight to your TV with zero remote typing.</p>
+        </article>
+        <article class="card">
+          <h3>Subtitles Search &amp; 5-Band EQ</h3>
+          <p>Search OpenSubtitles online or load local .srt files with live timing sync, custom colors, loudness boost, and edge brightness/volume swipes.</p>
+        </article>
+        <article class="card">
+          <h3>Live TV, EPG &amp; 4-Screen Multi-View</h3>
+          <p>Multi-playlist Xtream &amp; M3U support, horizontal XMLTV TV guide, Catch-Up playback, background DVR recording, and up to 4 live screens at once.</p>
+        </article>
+        <article class="card">
+          <h3>100% TV Remote &amp; PIN Control</h3>
+          <p>Full Android TV Leanback &amp; D-Pad navigation with customizable remote buttons, 4-digit Parental PIN lock, and local JSON backup export.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="notice-card">
+        <h2>Bring Your Own Content (BYOC) Notice</h2>
+        <p>
+          CineHub is an independent media and playlist player. CineHub does not host, bundle, sell, or provide any TV channels,
+          paid subscriptions, or copyrighted movie streams. Built-in Creative Commons films (such as <em>Sintel</em> and <em>Tears of Steel</em>)
+          are included for instant player testing.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" aria-label="Frequently asked questions">
+      <h2 class="section-title">Quick Setup &amp; FAQ</h2>
+      <div class="faq-list">
+        <details name="faq" open>
+          <summary>How do I install CineHub on Android TV or Fire TV?</summary>
+          <p>Install the free <strong>Downloader</strong> app on your TV, type code <strong>3763024</strong>, and click Install. Then use QR Push inside CineHub to load playlists from your phone.</p>
+        </details>
+        <details name="faq">
+          <summary>How do I stop buffering on slow Wi-Fi or 3G/4G?</summary>
+          <p>Tap the Gear icon inside the player (or open Hub → Settings) and turn on <strong>Low-Bandwidth / Data Saver Mode</strong> to cap HLS/DASH streams at 720p and prioritize fast start.</p>
+        </details>
+        <details name="faq">
+          <summary>What if a movie website fails to open on mobile data?</summary>
+          <p>Some ISPs block streaming domains via DNS. Enable Android <strong>Private DNS</strong> (<code>one.one.one.one</code>) in Network Settings or tap <strong>Open in Chrome</strong> on the error card.</p>
+        </details>
+        <details name="faq">
+          <summary>Is my playlist data private?</summary>
+          <p>Yes. Playlists, Xtream credentials, favorites, parental PINs, and DVR recordings stay strictly on your device. Read our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>CineHub • Android Phone &amp; Android TV Media Player</span>
+      <span><a href="privacy.html">Privacy Policy &amp; Disclaimer</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const copyBtn = document.getElementById("copy-code-btn");
+    const statusEl = document.getElementById("copy-status");
+    const tvCode = document.getElementById("tv-code").textContent.trim();
+
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(tvCode);
+        statusEl.textContent = "Copied TV Downloader code " + tvCode + " to clipboard.";
+      } catch {
+        statusEl.textContent = "Enter code " + tvCode + " in the Downloader app on your TV.";
+      }
+    });
+  </script>
+</body>
+</html>
